@@ -21,9 +21,9 @@ Full-spectrum security consultancy covering offensive services (pentest, red tea
 
 ### Certifications
 
-<!-- OSCP, OSWE -->
+OSCP, OSWE
 
 ### Elsewhere
 
 - LinkedIn: [in/maced0](https://www.linkedin.com/in/maced0/)
-- Site: <!-- [URL da Brecha](https://brechasec.com.br/) -->
+- Site: [URL da Brecha](https://brechasec.com.br/)
