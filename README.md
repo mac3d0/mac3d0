@@ -10,9 +10,9 @@
 
 ---
 
-Security analyst with 8+ years in penetration testing, ethical hacking and offensive security. Most of my work is hands on: breaking into web and mobile applications, testing corporate and cloud environments, and then sitting with the engineering teams to help close what I found.
+Security analyst with 8+ years in penetration testing, ethical hacking and offensive security. Most of my work is hands on, breaking into web and mobile applications, testing corporate and cloud environments, and then sitting with the engineering teams to help close what I found.
 
-I care about the part that comes after the exploit. A finding only matters when the developer reading the report can understand the risk, reproduce it, and ship the fix. That is where I spend the effort: a clear proof of concept, honest severity, and remediation a team can actually act on.
+I care about the part that comes after the exploit. A finding only matters when the developer reading the report can understand the risk, reproduce it, and ship the fix. That is where I spend the effort, on a clear proof of concept, honest severity, and remediation a team can actually act on.
 
 ### Areas of focus
 
@@ -65,11 +65,11 @@ I care about the part that comes after the exploit. A finding only matters when 
 ### Approach
 
 - I chase impact, not noise. Five findings that change how a system is secured beat fifty that nobody reads.
-- I test like an attacker and write like a defender: a real proof of concept, honest severity, and a fix that fits the next sprint.
+- I test like an attacker and write like a defender, with a real proof of concept, honest severity, and a fix that fits the next sprint.
 - I work close to the engineers. The report lands better when it is built with the people who own the code, not thrown over the wall.
-- I translate the finding for the room it is in: raw technical detail for the dev team, risk and business impact for management and commercial. Same issue, two languages.
+- I translate the finding for the room it is in, raw technical detail for the dev team, risk and business impact for management and commercial. Same issue, two languages.
 - Everything I run stays inside an authorized scope. No exceptions.
 
 ### Contact
 
-- **LinkedIn:** [in/maced0](https://www.linkedin.com/in/maced0/)
+- **LinkedIn** [in/maced0](https://www.linkedin.com/in/maced0/)
