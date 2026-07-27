@@ -23,6 +23,8 @@ I care about the part that comes after the exploit. A finding only matters when 
   <img src="https://img.shields.io/badge/Infrastructure%20%26%20Network-005288?style=flat-square&logo=cisco&logoColor=white" alt="Infrastructure & Network">
   <img src="https://img.shields.io/badge/Android%20Pentest-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Pentest">
   <img src="https://img.shields.io/badge/iOS%20Pentest-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS Pentest">
+  <img src="https://img.shields.io/badge/DevSecOps-0A66C2?style=flat-square&logo=githubactions&logoColor=white" alt="DevSecOps">
+  <img src="https://img.shields.io/badge/Code%20Review-6E40C9?style=flat-square&logo=github&logoColor=white" alt="Code Review">
 </p>
 
 ### What I do
