@@ -14,6 +14,17 @@ Security analyst with 8+ years in penetration testing, ethical hacking and offen
 
 I care about the part that comes after the exploit. A finding only matters when the developer reading the report can understand the risk, reproduce it, and ship the fix. That is where I spend the effort: a clear proof of concept, honest severity, and remediation a team can actually act on.
 
+### Areas of focus
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Red%20Team-8B0000?style=flat-square&logo=hackthebox&logoColor=white" alt="Red Team">
+  <img src="https://img.shields.io/badge/Web%20Pentest-000000?style=flat-square&logo=owasp&logoColor=white" alt="Web Pentest">
+  <img src="https://img.shields.io/badge/API%20Pentest-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="API Pentest">
+  <img src="https://img.shields.io/badge/Infrastructure%20%26%20Network-005288?style=flat-square&logo=cisco&logoColor=white" alt="Infrastructure & Network">
+  <img src="https://img.shields.io/badge/Android%20Pentest-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Pentest">
+  <img src="https://img.shields.io/badge/iOS%20Pentest-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS Pentest">
+</p>
+
 ### What I do
 
 - **Penetration testing** on web and mobile applications, corporate networks and cloud environments
