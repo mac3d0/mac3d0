@@ -67,6 +67,7 @@ I care about the part that comes after the exploit. A finding only matters when 
 - I chase impact, not noise. Five findings that change how a system is secured beat fifty that nobody reads.
 - I test like an attacker and write like a defender: a real proof of concept, honest severity, and a fix that fits the next sprint.
 - I work close to the engineers. The report lands better when it is built with the people who own the code, not thrown over the wall.
+- I translate the finding for the room it is in: raw technical detail for the dev team, risk and business impact for management and commercial. Same issue, two languages.
 - Everything I run stays inside an authorized scope. No exceptions.
 
 ### Contact
