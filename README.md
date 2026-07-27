@@ -62,9 +62,12 @@ I care about the part that comes after the exploit. A finding only matters when 
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
 </p>
 
-### How I work
+### Approach
 
-Every engagement runs under a signed contract and an authorized scope. I never test anything without written authorization from the asset owner. Whatever is public in these repositories is here for research and defensive use.
+- I chase impact, not noise. Five findings that change how a system is secured beat fifty that nobody reads.
+- I test like an attacker and write like a defender: a real proof of concept, honest severity, and a fix that fits the next sprint.
+- I work close to the engineers. The report lands better when it is built with the people who own the code, not thrown over the wall.
+- Everything I run stays inside an authorized scope. No exceptions.
 
 ### Contact
 
