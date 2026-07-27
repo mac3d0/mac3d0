@@ -49,13 +49,6 @@ I care about the part that comes after the exploit. A finding only matters when 
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
 </p>
 
-### A few repositories worth a look
-
-- **[jexboss](https://github.com/mac3d0/jexboss)** — enhanced fork of JexBoss with a Shodan driven bulk scan mode, quiet mode and a live progress bar. Authorized and educational use only.
-- **[rf-occupancy-monitor](https://github.com/mac3d0/rf-occupancy-monitor)** — RTL-SDR spectrum occupancy monitor. Reports which channels are busy from energy alone, no demodulation, for authorized spectrum monitoring and TSCM.
-- **[CVE-2021-4034-pwnkit](https://github.com/mac3d0/CVE-2021-4034-pwnkit)** — educational proof of concept for PwnKit, local privilege escalation through polkit's pkexec.
-- **[SKILLS](https://github.com/mac3d0/SKILLS)** — skills and protocols for offensive security AI agents, wired to PTES and MITRE ATT&CK.
-
 ### How I work
 
 Every engagement runs under a signed contract and an authorized scope. I never test anything without written authorization from the asset owner. Whatever is public in these repositories is here for research and defensive use.
